@@ -36,3 +36,8 @@ python scripts/build_kb.py
 ## 使用建议
 
 纸面报告可插入图 3、图 1、图 2 中的 2—3 张高清截图；SVG 版本可无损放大。任何统计数字请以 `data/stats.json` 为准。
+
+## 设计风格专题文献库
+
+- [style-literature/README.md](style-literature/README.md)：设计风格论文 40、书籍 29、推文/网络文章 18，共 87 条。
+- [style-literature/style_index.md](style-literature/style_index.md)：按风格流派整理的阅读索引。
